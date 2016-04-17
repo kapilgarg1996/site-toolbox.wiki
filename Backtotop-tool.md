@@ -40,3 +40,6 @@ If you want this button for your whole webpage then do nothing and create it wit
 ```javascript
 var button = Toolbox.addTool('tool1', 'backtotop') ;
 ```
+
+
+__Note : button position and size is configured with css so you need to include the css file also.__
