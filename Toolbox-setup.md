@@ -1,6 +1,4 @@
-1. [Download](https://github.com/kapilgarg1996/site-toolbox/releases/latest) the toolbox. Download both the `js` and `css` file.
-
-__Assuming you save the js file as `toolbox.js`__
+1. [Download](https://github.com/kapilgarg1996/site-toolbox/releases/latest) the toolbox. Download both the `js` and `css` file. (__save the js file as `toolbox.js`__)
 
 2. If you want to use toolbox in an AMD module then just add it as a dependency.
 ```javascript
@@ -14,7 +12,7 @@ define(['toolbox'], function(Toolbox){
 var Toolbox = require('toolbox') ;
 ```
 
-3. If you want to use it in a webpage as a standalone script then just include it in the webpage and `Toolbox` will be available as a browser global.
+4. If you want to use it in a webpage as a standalone script then just include it in the webpage and `Toolbox` will be available as a browser global.
 ```javascript
 <script src='toolbox.js'></script>
 <script>
