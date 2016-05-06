@@ -1,4 +1,4 @@
-1. [Download](https://github.com/kapilgarg1996/site-toolbox/releases/tag/2.0) the toolbox. You can download the minified version also.
+1. [Download](https://github.com/kapilgarg1996/site-toolbox/releases/latest) the toolbox. You can download the minified version also.
 
 2. If you want to use toolbox in an AMD module then just add it as a dependency.
 ```javascript
