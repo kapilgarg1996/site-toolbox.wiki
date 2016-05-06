@@ -75,7 +75,7 @@ __Note that this time the button element is inside the container, so that this b
 ```
 
 **Page 3**
-```
+```html
 <div id='container'>
 <p>Some contents on page 3</p>
 <button id='button' data-toolbox-url='/page4.html'>Change Page</button>
