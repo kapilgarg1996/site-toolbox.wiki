@@ -42,4 +42,4 @@ var button = Toolbox.addTool('tool1', 'backtotop') ;
 ```
 
 
-__Note : button position and size is configured with css so you need to include the css file also.__
+__Note : Make sure you supply the html elements as the jquery objects for them. For example : to supply `container` argument, pass my container as `$('#container-id')`__
