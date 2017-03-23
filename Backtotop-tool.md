@@ -1,4 +1,4 @@
-`backtotop` is a simple independent tool which provides a basic but useful button on your webpage which brings the user back to top. Its independent because it does not depend on jquery or other library.
+`backtotop` is a simple independent tool which provides a basic but useful button on your webpage which brings the user back to top. 
 
 ## Configuration
 
